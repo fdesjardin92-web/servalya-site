@@ -3,218 +3,377 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Servalya – Kit SAV de janvier</title>
-<meta name="claude:search" content="Page de vente de Servalya, société de support client assisté par IA. Elle présente le Kit SAV de janvier pour boutiques Shopify, avec 20 réponses prêtes à envoyer et 14 jours d'essai de l'assistant, puis la liste d'attente de l'assistant en abonnement. Page bleu cobalt et blanc, avec exemples de réponses, prix, FAQ, mentions légales et CGV. Aussi : landing page, site vitrine.">
-<meta name="description" content="20 réponses SAV prêtes à envoyer, écrites pour votre boutique Shopify, livrées en 48 h, avec 14 jours d'essai de l'assistant qui prépare vos brouillons.">
+<title>Servalya réceptionniste IA</title>
+<meta name="claude:search" content="Site vitrine de Servalya : un assistant téléphonique qui décroche quand l'entreprise ne peut pas, repère les urgences et envoie un résumé par SMS. Le visiteur découvre le fonctionnement, les offres pour artisans et pour réseaux d'agences, puis réserve une démo. Style premium bleu nuit, vert sarcelle et crème, avec une maquette de téléphone. Page d'accueil, landing page, site d'entreprise.">
+<meta name="description" content="Servalya : votre assistant téléphonique répond 24 h sur 24, repère les urgences et vous envoie chaque demande par SMS. Pour les artisans et les réseaux d'agences.">
+<link rel="icon" href="symbole.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b1020,#e8ecf8);--soft:light-dark(#4a5270,#a9b2cc);--pale:light-dark(#eef2ff,#141a2e);--line:light-dark(#d6ddf5,#263052);--blue:#1240e0;--blue2:light-dark(#1240e0,#6f8cff);--on:#ffffff}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--navy:#10283B;--navy2:#0B1D2B;--teal:#0A827F;--teal2:#5FC4BF;--cream:#F8F5EF;--paper:#FCFAF6;--ink:#10283B;--muted:#55677A;--line:#E3DED3;--onnavy:#C9D3DA}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.08;margin:0}
-h2{font-size:clamp(28px,4vw,42px)}
-a{color:var(--blue2)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
-.band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,16px)}
-.in{max-width:1180px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--blue);color:var(--on);font-weight:600;text-decoration:none;font-size:17px}
-.btn.alt{background:transparent;color:var(--blue2);border:2px solid var(--blue2)}
-.btn:focus-visible{outline:3px solid #ff4f00;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a{color:inherit}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:640px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,summary:focus-visible,nav a:focus-visible{outline:3px solid var(--teal2);outline-offset:3px}
+.btn.main{background:var(--teal);color:#fff}
+.btn.main:hover{background:#08706D}
+.btn.ghost{border:1.5px solid rgba(248,245,239,.35);color:var(--cream)}
+.btn.line{border:1.5px solid var(--navy);color:var(--navy)}
+
+/* nav */
+header.top{position:sticky;top:0;z-index:10;background:rgba(16,40,59,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+header.top .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+header.top img{height:40px;width:auto}
+nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+nav a{color:var(--onnavy);text-decoration:none;font-size:15px}
+nav a:hover{color:#fff}
+header.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){nav{display:none}header.top .btn{margin-left:auto}}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#173A52 0%,var(--navy) 45%,var(--navy2) 100%);color:var(--cream);padding-top:clamp(48px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;line-height:1.02}
+.hero .lead{color:var(--onnavy);max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.facts{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:32px;color:var(--onnavy);font-size:14px}
+.facts span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal2);margin-right:8px;vertical-align:middle}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* phone mock */
+.stage{position:relative;display:flex;justify-content:center;padding:12px 0 8px}
+.stage::before{content:"";position:absolute;inset:8% 6% 0;background:radial-gradient(closest-side,rgba(95,196,191,.28),transparent);filter:blur(10px)}
+.phone{position:relative;width:min(330px,86vw);background:#0A1824;border-radius:44px;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1.5px rgba(255,255,255,.08)}
+.screen{background:linear-gradient(180deg,#F4F1EA,#ECE7DD);border-radius:34px;padding:18px 16px 22px;color:var(--ink);min-height:520px;display:flex;flex-direction:column;gap:12px}
+.notch{width:96px;height:24px;background:#0A1824;border-radius:0 0 14px 14px;margin:-18px auto 4px}
+.call{background:var(--navy);color:var(--cream);border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.call .dot{width:38px;height:38px;border-radius:50%;background:var(--teal);display:grid;place-items:center;flex:none}
+.call b{font-family:Manrope,sans-serif;font-size:15px;display:block}
+.call small{color:var(--onnavy);font-size:13px}
+.bubble{background:#fff;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 1px 0 var(--line)}
+.bubble.me{background:#DDEFEC;border-radius:16px 16px 4px 16px;align-self:flex-end;max-width:85%}
+.sms{margin-top:auto;background:#fff;border-radius:18px;padding:14px 16px;border:1px solid var(--line)}
+.sms .head{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:8px}
+.tag{display:inline-block;background:#FCE7E4;color:#A1281C;font-weight:700;font-size:12px;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.sms p{font-size:14px;line-height:1.5}
+.sample{font-size:12px;color:var(--onnavy);text-align:center;margin-top:14px}
+
+/* stats */
+.stats{background:var(--navy2);color:var(--cream);padding-block:40px}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.stats b{font-family:Manrope,sans-serif;font-size:clamp(38px,5vw,56px);font-weight:800;color:var(--teal2);display:block;line-height:1}
+.stats p{color:var(--onnavy);margin-top:10px;max-width:300px}
+.src{font-size:13px;color:#8FA2B0;margin-top:22px;max-width:1200px;margin-inline:auto}
+@media(max-width:720px){.stats .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:48px;position:relative}
+.steps::before{content:"";position:absolute;top:22px;left:22px;right:22px;height:2px;background:linear-gradient(90deg,var(--teal),rgba(10,130,127,.15))}
+.step{position:relative}
+.step .ic{width:46px;height:46px;border-radius:50%;background:var(--navy);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 0 0 6px var(--cream)}
+.step p{color:var(--muted);margin-top:8px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps::before{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* audiences */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:44px}
+.aud{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,36px)}
+.aud .who{color:var(--teal);font-weight:600;font-size:15px}
+.aud h3{font-size:clamp(22px,2.4vw,28px);margin-top:6px}
+.aud ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.aud li{padding-left:28px;position:relative}
+.aud li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:10px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* pricing */
+.pricing{background:var(--navy);color:var(--cream)}
+.pricing .lead{color:var(--onnavy)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.plan{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.plan.best{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.plan .kind{font-size:14px;color:var(--teal2);font-weight:600}
+.plan.best .kind{color:var(--teal)}
+.plan h3{font-size:24px;margin-top:4px}
+.price{font-family:Manrope,sans-serif;font-size:44px;font-weight:800;margin-top:18px;line-height:1}
+.price small{font:500 15px Inter,sans-serif;opacity:.75}
+.plan .vol{margin-top:10px;font-size:15px;opacity:.85}
+.plan ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:9px;font-size:15px}
+.plan li{padding-left:24px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:8px;border-left:2px solid var(--teal2);border-bottom:2px solid var(--teal2);transform:rotate(-45deg)}
+.plan.best li::before{border-color:var(--teal)}
+.plan .btn{margin-top:auto}
+.plan .btn.ghost{border-color:rgba(248,245,239,.35)}
+.note{margin-top:22px;color:var(--onnavy);font-size:15px}
+@media(max-width:960px){.plans{grid-template-columns:minmax(0,1fr)}}
+
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px}
+.trust div{border-top:2px solid var(--navy);padding-top:18px}
+.trust p{color:var(--muted);margin-top:8px}
+@media(max-width:860px){.trust{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.trust{grid-template-columns:minmax(0,1fr)}}
+
+/* founder */
+.founder{background:var(--paper);border-block:1px solid var(--line)}
+.founder .wrap{max-width:880px;text-align:center}.founder .lead{margin-inline:auto}.founder .trio{justify-content:center}
+.motto{font-family:Manrope,sans-serif;font-size:clamp(24px,3vw,34px);font-weight:800;margin-top:14px}
+.trio{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.trio span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+.trio b{color:var(--teal)}
+
+/* faq */
+.faq{max-width:820px;margin-top:36px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;font-family:Manrope,sans-serif;font-weight:700;font-size:18px;padding:16px 36px 16px 0;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px;color:var(--teal)}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 18px;max-width:720px}
+
+/* final */
+.final{background:linear-gradient(135deg,var(--teal) 0%,#086F6C 100%);color:#fff;text-align:center}
+.final h2{max-width:760px;margin:0 auto}
+.final p{max-width:560px;margin:16px auto 0;color:#E3F2F1}
+.final .cta{justify-content:center}
+.final .btn.main{background:var(--navy)}
+.final .btn.ghost{border-color:rgba(255,255,255,.5);color:#fff}
+
+/* footer */
+footer{background:var(--navy2);color:var(--onnavy);font-size:14px}
+footer .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
+footer img{height:44px;width:auto}
+footer h4{color:var(--cream);font:700 15px Manrope,sans-serif;margin:0 0 8px}
+footer p{margin-bottom:12px}
+footer a{color:var(--cream)}
+@media(max-width:760px){footer .grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
 
-<style>
-nav{position:sticky;top:0;z-index:5;background:var(--blue);color:var(--on)}
-nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);max-width:none}
-nav b{font-family:"Space Grotesk",sans-serif;font-size:22px;letter-spacing:.2px}
-nav a{color:var(--on);text-decoration:none;font-weight:500}
-nav .links{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-nav .cta{background:var(--on);color:var(--blue);padding:8px 16px;border-radius:10px;font-weight:600}
-@media(max-width:640px){nav .hide{display:none}}
-</style>
-<nav><div class="in"><b>Servalya</b><div class="links"><a class="hide" href="#kit">Le kit</a><a class="hide" href="#offres">Offres</a><a class="hide" href="#faq">FAQ</a><a class="cta" href="https://buy.stripe.com/5kQ8wPcGFaVUaeG1kJ0Ba00">Commander</a></div></div></nav>
+<header class="top">
+  <div class="wrap">
+    <a href="#"><img src="logo-inverse.png" alt="Servalya" width="134" height="40"></a>
+    <nav aria-label="Sections">
+      <a href="#comment">Comment ça marche</a>
+      <a href="#pour-qui">Pour qui</a>
+      <a href="#offres">Offres</a>
+      <a href="#confiance">Confiance</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn main" href="mailto:contact@servalya.fr?subject=Demande%20de%20d%C3%A9mo%20Servalya">Réserver une démo</a>
+  </div>
+</header>
 
-<style>
-.hero{background:var(--blue);color:var(--on);padding-top:clamp(28px,4vw,56px)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(34px,5vw,52px);color:var(--on)}
-.hero p.sub{font-size:18px;opacity:.95;margin:18px 0 26px;max-width:36em}
-.hero .btn{background:var(--on);color:var(--blue)}
-.hero small{display:block;margin-top:14px;opacity:.9;font-size:14.5px}
-.hero .shot{position:relative}
-.hero .shot img{border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(-1.5deg)}
-.hero .shot img+img{position:absolute;width:62%;right:-4%;bottom:-12%;transform:rotate(3deg)}
-.hero .src{font-size:13.5px;opacity:.85;margin-top:22px}
-@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .shot{margin-bottom:40px}}
-</style>
-<header class="band hero"><div class="in">
-<div>
-<h1>Près d'un produit commandé en ligne sur quatre est retourné. En janvier, toutes les questions arrivent en même temps.</h1>
-<p class="sub">20 réponses SAV prêtes à envoyer, écrites pour votre boutique Shopify, livrées en 48 h. En plus : 14 jours d'essai de notre assistant, qui prépare tout seul les brouillons de réponse dans votre boîte mail. Vous relisez, vous envoyez.</p>
-<a class="btn" href="https://buy.stripe.com/5kQ8wPcGFaVUaeG1kJ0Ba00">Je veux mon kit – 149 € HT</a>
-<small>Livraison sous 48 h · 14 jours d'essai de l'assistant inclus · Satisfait ou remboursé</small>
-<p class="src">Selon la FEVAD, près d'un quart des produits non alimentaires commandés en ligne font l'objet d'un retour (chiffre 2021 cité par <a style="color:inherit" href="https://www.lsa-conso.fr/e-commerce-les-retours-gratuits-en-sursis,439161">LSA</a>). Des données FEVAD plus récentes, relayées par <a style="color:inherit" href="https://www.shopify.com/fr/blog/retour-e-commerce">Shopify</a>, donnent environ 24 % pour 2023-2024.</p>
-</div>
-<div class="shot"><img src="l2.jpg" alt="Exemple de réponse du kit : colis marqué livré mais pas reçu"><img src="r2.jpg" alt="Exemple de réponse du kit : cadeau à rendre sans facture"></div>
-</div></header>
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Plus aucun appel perdu.</h1>
+      <p class="lead">Quand vous ne pouvez pas décrocher, votre assistant répond avec le nom de votre entreprise, repère les urgences et vous envoie la demande par SMS. Vous rappelez quand vous pouvez, avec toutes les infos.</p>
+      <div class="cta">
+        <a class="btn main" href="mailto:contact@servalya.fr?subject=Demande%20de%20d%C3%A9mo%20Servalya">Réserver une démo</a>
+        <a class="btn ghost" href="#offres">Voir les offres</a>
+      </div>
+      <div class="facts"><span>Répond 24 h sur 24</span><span>Vous gardez votre numéro</span><span>Données hébergées en Europe</span><span>Sans engagement</span></div>
+    </div>
+    <div>
+      <div class="stage">
+        <div class="phone" role="img" aria-label="Exemple : un client signale une fuite, l'assistant répond et l'artisan reçoit un SMS de résumé">
+          <div class="screen">
+            <div class="notch"></div>
+            <div class="call">
+              <div class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
+              <div><b>Assistant Servalya</b><small>Appel en cours · 1 min 42</small></div>
+            </div>
+            <div class="bubble">Bonjour, vous êtes bien chez Plomberie Martin. Je suis l'assistant virtuel de l'entreprise. Comment puis-je vous aider ?</div>
+            <div class="bubble me">J'ai une fuite sous l'évier, ça coule beaucoup.</div>
+            <div class="bubble">Coupez l'arrivée d'eau générale en attendant. Quelle est l'adresse de l'intervention ?</div>
+            <div class="sms">
+              <div class="head"><span>SMS reçu par l'artisan</span><span>à l'instant</span></div>
+              <span class="tag">URGENT</span>
+              <p>M. Durand, 06 12 34 56 78 · Mérignac · Fuite sous l'évier, eau coupée · Dispo ce matin · À rappeler</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sample">Exemple d'appel, nom et numéro fictifs.</p>
+    </div>
+  </div>
+</section>
 
-<style>
-.ben .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:28px}
-.ben h3{font-size:22px;margin-bottom:10px;color:var(--blue2)}
-.ben p{margin:0;color:var(--soft)}
-@media(max-width:820px){.ben .grid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band ben"><div class="in">
-<h2>Moins de temps sur la boîte SAV, plus de clients rassurés</h2>
-<div class="grid">
-<div><h3>Plus jamais de page blanche</h3><p>« Où est mon colis ? », « C'est un cadeau, je peux le rendre ? », « Je n'ai pas été remboursé »… Les 20 cas de janvier ont déjà leur réponse. Vous copiez, vous adaptez le prénom, vous envoyez.</p></div>
-<div><h3>Moins d'avis 1 étoile</h3><p>Chaque réponse donne une date, une action et une porte de sortie. Le client sait ce qui se passe, il n'a plus besoin de s'énerver en public.</p></div>
-<div><h3>Appuyé sur le droit de la consommation</h3><p>Rétractation, remboursement sous 14 jours, colis perdu, garantie de 2 ans : chaque réponse cite l'article du Code de la consommation sur lequel elle s'appuie, vérifié sur Legifrance à la date de rédaction. Le kit ne remplace pas un conseil juridique pour un cas particulier.</p></div>
-</div></div></section>
+<section class="stats">
+  <div class="wrap">
+    <div><b>56 %</b><p>seulement des appels vers une entreprise tombent sur une personne.</p></div>
+    <div><b>82 %</b><p>des clients appellent un concurrent si personne ne répond.</p></div>
+    <div><b>42 %</b><p>seulement laissent un message sur le répondeur.</p></div>
+  </div>
+  <p class="src" style="padding-inline:max(5vw,16px)">Sources : Invoca, plus de 70 millions d'appels, cité par CloudTalk ; CallRail, septembre 2025, cité par CloudTalk.</p>
+</section>
 
-<style>
-.kit{background:var(--pale)}
-.kit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.kit ul{list-style:none;padding:0;margin:22px 0 0}
-.kit li{padding:14px 0;border-bottom:1px solid var(--line)}
-.kit li b{color:var(--blue2)}
-.kit figure{margin:0}
-.kit figcaption{font-size:14px;color:var(--soft);margin-top:10px}
-.kit img{border-radius:14px;border:1px solid var(--line)}
-@media(max-width:820px){.kit .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band kit" id="kit"><div class="in">
-<div>
-<h2>Ce qu'il y a dans le kit</h2>
-<ul>
-<li><b>20 réponses types</b> en 5 familles : livraison, retours, remboursement, échange, client mécontent.</li>
-<li><b>Un schéma d'une page</b> : quel message reçu, quelle réponse envoyer.</li>
-<li><b>Votre ton, vos délais, votre politique de retour</b> déjà intégrés, grâce à un questionnaire de 5 minutes.</li>
-<li><b>Le guide d'installation</b> dans Gmail et la boîte de réception Shopify, en 30 minutes.</li>
-<li><b>14 jours d'essai de l'assistant</b> : chaque message SAV qui arrive reçoit un brouillon de réponse dans votre boîte mail, écrit à partir de vos règles. Rien ne part sans votre accord.</li>
-</ul>
-</div>
-<figure><img src="r2.jpg" alt="Réponse R2 du kit : cadeau sans facture" loading="lazy"><figcaption>Exemple réel : la réponse R2, écrite pour la boutique Oreluma. Prénom et dates d'exemple.</figcaption></figure>
-</div></section>
+<section class="band" id="comment">
+  <div class="wrap">
+    <h2>Opérationnel en quelques jours, sans changer de numéro</h2>
+    <p class="lead">On configure l'assistant avec vous : vos services, votre zone, vos règles d'urgence. Ensuite, il travaille pendant que vous êtes sur le terrain.</p>
+    <div class="steps">
+      <div class="step"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5FC4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div><h3>Renvoi</h3><p>Vos appels non décrochés sont renvoyés vers l'assistant. Deux minutes, depuis votre téléphone.</p></div>
+      <div class="step"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5FC4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Réponse</h3><p>Il se présente comme votre assistant virtuel, pose les bonnes questions et repère les urgences.</p></div>
+      <div class="step"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5FC4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h3>SMS</h3><p>Vous recevez un résumé clair juste après l'appel : qui, pour quoi, où, quand rappeler.</p></div>
+      <div class="step"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5FC4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div><h3>Bilan</h3><p>Chaque mois, les appels récupérés, les demandes par type et ce qui a été transmis.</p></div>
+    </div>
+  </div>
+</section>
 
-<style>
-.who .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.who .big{font-family:"Space Grotesk",sans-serif;font-size:clamp(60px,9vw,110px);line-height:1;color:var(--blue2);font-weight:700}
-.who p{color:var(--soft);font-size:17px}
-.who .note{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--pale)}
-@media(max-width:820px){.who .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band who"><div class="in">
-<div><div class="big">15 ans</div><p>de support client N2/N3 pour des grands comptes : La Banque Postale, CGI, Isocel.</p></div>
-<div>
-<h2>Qui est derrière ce kit ?</h2>
-<p>Servalya, société de support client assisté par IA. Nos agents IA préparent les réponses, nos experts les valident. Fondée par Fredner Desjardins, lui-même e-commerçant Shopify (Oreluma) : le kit est celui qu'il utilise pour sa propre boutique.</p>
-<div class="note"><b>Offre fondateurs :</b> les 5 premiers clients paient 99 € HT au lieu de 149 € HT, en échange d'un avis honnête après janvier. <a href="https://buy.stripe.com/6oU9AT2218NM1IabZn0Ba01">J'en profite</a></div>
-</div>
-</div></section>
+<section class="band" id="pour-qui" style="padding-top:0">
+  <div class="wrap">
+    <h2>Pensé pour les métiers qui ne peuvent pas décrocher</h2>
+    <div class="split">
+      <div class="aud">
+        <p class="who">Artisans</p>
+        <h3>Plombiers, chauffagistes et autres métiers d'intervention</h3>
+        <ul>
+          <li>Panne, devis ou entretien : la demande est triée dès l'appel</li>
+          <li>Fuite ou odeur de gaz : consignes de sécurité données tout de suite, puis SMS urgent</li>
+          <li>Rendez-vous notés dans votre agenda</li>
+          <li>Relance des devis et demande d'avis Google en formule Complète</li>
+        </ul>
+      </div>
+      <div class="aud">
+        <p class="who">Réseaux et multi-sites</p>
+        <h3>Agences immobilières, services à la personne</h3>
+        <ul>
+          <li>Chaque agence garde son nom et son numéro</li>
+          <li>Familles, clients et candidats : chaque demande arrive à la bonne personne</li>
+          <li>Un bilan par agence : appels récupérés, demandes par type, délais de rappel</li>
+          <li>Un pilote de 30 jours sur 1 ou 3 agences, au choix</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-<style>
-.off{background:var(--blue);color:var(--on)}
-.off h2{color:var(--on)}
-.off .lead{opacity:.92;margin:10px 0 28px;font-size:18px}
-.off .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.card{background:var(--bg);color:var(--ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.card h3{font-size:21px}
-.card .p{font-family:"Space Grotesk",sans-serif;font-size:38px;font-weight:700;color:var(--blue2);line-height:1}
-.card .p span{font-size:15px;color:var(--soft);font-weight:500;font-family:Inter,sans-serif}
-.card p{margin:0;color:var(--soft);flex:1}
-.card.top{outline:3px solid #ff4f00}
-.off .fine{margin-top:22px;opacity:.92;font-size:15px}
-@media(max-width:900px){.off .grid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band off" id="offres"><div class="in">
-<h2 id="countdown">Janvier arrive. Votre SAV est prêt ?</h2>
-<p class="lead">Votre kit est livré par e-mail sous 48 h ouvrées après le questionnaire.</p>
-<div class="grid">
-<div class="card top"><h3>Kit SAV de janvier</h3><div class="p">149 € <span>HT · paiement unique</span></div><p>20 réponses personnalisées, livrées en 48 h, et 14 jours d'essai de l'assistant. 99 € HT pour les 5 premiers clients.</p><a class="btn" href="https://buy.stripe.com/5kQ8wPcGFaVUaeG1kJ0Ba00">Je réserve mon kit</a></div>
-<div class="card"><h3>Assistant SAV en abonnement</h3><div class="p">Bientôt <span>liste d'attente</span></div><p>L'assistant prépare chaque mois les brouillons de réponse dans votre boîte mail, à partir de votre kit et de vos règles. Vous relisez, vous envoyez. Prix annoncé aux inscrits avant l'ouverture.</p><a class="btn alt" href="mailto:contact@servalya.fr?subject=Liste%20d%27attente%20-%20Assistant%20SAV">M'inscrire sur la liste d'attente</a></div>
-</div>
-<p class="fine">Prix hors taxes, TVA à 20 % en plus. Garantie : si le kit ne vous fait pas gagner de temps dès la première semaine, vous êtes remboursé. Un mail suffit.</p>
-</div></section>
+<section class="band pricing" id="offres">
+  <div class="wrap">
+    <h2>Des offres claires, sans engagement</h2>
+    <p class="lead">Les volumes inclus couvrent l'activité normale d'une entreprise. Au-delà, chaque minute et chaque SMS sont facturés au tarif affiché.</p>
+    <div class="plans">
+      <div class="plan">
+        <p class="kind">Artisans</p>
+        <h3>Essentiel</h3>
+        <p class="price">99 € <small>HT par mois</small></p>
+        <p class="vol">200 minutes (environ 100 appels) et 150 SMS</p>
+        <ul>
+          <li>Réponse 24 h sur 24</li>
+          <li>Tri des demandes et des urgences</li>
+          <li>SMS de résumé après chaque appel</li>
+          <li>Prise de rendez-vous dans votre agenda</li>
+        </ul>
+        <a class="btn ghost" href="mailto:contact@servalya.fr?subject=Offre%20Essentiel">Choisir Essentiel</a>
+      </div>
+      <div class="plan best">
+        <p class="kind">Artisans · le plus complet</p>
+        <h3>Complet</h3>
+        <p class="price">149 € <small>HT par mois</small></p>
+        <p class="vol">300 minutes (environ 150 appels) et 300 SMS</p>
+        <ul>
+          <li>Tout Essentiel</li>
+          <li>Relance des devis non signés</li>
+          <li>Demande d'avis Google après chaque intervention</li>
+          <li>Écoute des appels et amélioration du script</li>
+          <li>Bilan mensuel</li>
+        </ul>
+        <a class="btn main" href="mailto:contact@servalya.fr?subject=Offre%20Complet">Choisir Complet</a>
+      </div>
+      <div class="plan">
+        <p class="kind">Réseaux et multi-sites</p>
+        <h3>Pilote 30 jours</h3>
+        <p class="price">249 € <small>HT, 1 agence</small></p>
+        <p class="vol">ou 490 € HT pour 3 agences</p>
+        <ul>
+          <li>100 appels et 200 SMS par agence</li>
+          <li>Mise en service offerte pour le pilote</li>
+          <li>Bilan à 30 jours, agence par agence</li>
+          <li>Déploiement ensuite sur devis, selon vos volumes</li>
+        </ul>
+        <a class="btn ghost" href="mailto:contact@servalya.fr?subject=Pilote%20r%C3%A9seau">Lancer un pilote</a>
+      </div>
+    </div>
+    <p class="note">Au-delà des volumes : 0,30 € HT la minute et 0,15 € HT le SMS pour les artisans ; 0,60 € HT l'appel et 0,15 € HT le SMS pour les réseaux. Mise en service artisans : 290 € HT, offerte aux 3 premiers pilotes de Gironde. Prix hors taxes, TVA à 20 % en plus.</p>
+  </div>
+</section>
 
-<style>
-.faq details{border-bottom:1px solid var(--line);padding:18px 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;display:flex;align-items:center}
-.faq summary:focus-visible{outline:3px solid #ff4f00;outline-offset:3px}
-.faq details p{color:var(--soft);margin:8px 0 0;max-width:70ch}
-.faq .in{max-width:860px}
-</style>
-<section class="band faq" id="faq"><div class="in">
-<h2>Questions fréquentes</h2>
-<details><summary>Vous avez accès à ma boutique ?</summary><p>Non, jamais. Pour l'essai, l'assistant lit seulement les messages que vous rangez sous une étiquette « SAV » dans votre boîte mail, et y dépose des brouillons. Il n'envoie rien : c'est vous qui cliquez sur « Envoyer ». La base de données de l'assistant est hébergée dans l'Union européenne (Paris) et l'IA utilisée est celle de Mistral AI, société française, qui ne se sert pas de ces échanges pour entraîner ses modèles.</p></details>
-<details><summary>Je vends sur WooCommerce, ça marche ?</summary><p>Oui, les réponses fonctionnent avec n'importe quelle boîte mail. Seul le guide d'installation est pensé pour Gmail et Shopify.</p></details>
-<details><summary>Et après les 14 jours ?</summary><p>Le kit reste à vous, pour toute l'année. L'essai s'arrête tout seul, sans engagement. Si vous voulez continuer, inscrivez-vous sur la liste d'attente de l'assistant en abonnement.</p></details>
-<details><summary>Que se passe-t-il après le paiement ?</summary><p>Vous arrivez directement sur un questionnaire de 5 minutes (ton, délais, politique de retour). Votre kit est livré par e-mail sous 48 h après vos réponses.</p></details>
-</div></section>
+<section class="band" id="confiance">
+  <div class="wrap">
+    <h2>Conçu pour respecter vos clients et la loi</h2>
+    <div class="trust">
+      <div><h3>Données en Europe</h3><p>Appels traités par un prestataire hébergé à Francfort, avec un contrat de traitement des données conforme au RGPD.</p></div>
+      <div><h3>Transparence</h3><p>L'assistant annonce toujours qu'il est un assistant virtuel, comme le prévoit le règlement européen sur l'IA.</p></div>
+      <div><h3>Enregistrement encadré</h3><p>L'appelant est prévenu que l'appel peut être enregistré, et les enregistrements sont gardés peu de temps.</p></div>
+      <div><h3>Rien d'inventé</h3><p>Pas de prix ferme, pas de diagnostic, pas d'heure promise : il transmet, vous décidez.</p></div>
+    </div>
+  </div>
+</section>
 
-<style>
-footer{background:var(--pale);border-top:1px solid var(--line)}
-footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
-footer b{font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--blue2)}
-footer p,footer li{color:var(--soft);font-size:15px}
-footer details{border-top:1px solid var(--line);padding:12px 0}
-footer summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
-footer h4{margin:14px 0 4px;font-size:15px}
-footer table{border-collapse:collapse;width:100%;font-size:14px}
-footer td,footer th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
-.scroll{overflow-x:auto}
-</style>
-<footer class="band"><div class="in">
-<div class="top"><b>Servalya</b><p>Support client assisté par IA · <a href="mailto:contact@servalya.fr">contact@servalya.fr</a> (contact@servalya.fr)</p></div>
+<section class="band founder">
+  <div class="wrap">
+    <div>
+      <h2>Qui est derrière Servalya</h2>
+      <p class="lead">Fredner Desjardins a passé 15 ans dans le support client N2 et N3 pour de grands comptes, dont La Banque Postale et CGI. Il a fondé Servalya à Mios, en Gironde, pour que les petites entreprises ne perdent plus de clients faute de pouvoir décrocher.</p>
+      <p class="motto">Support intelligent. Expertise humaine.</p>
+      <div class="trio"><span><b>L'IA</b> prépare</span><span><b>Un humain</b> vérifie</span><span><b>Vous</b> décidez</span></div>
+    </div>
+  </div>
+</section>
 
-<details id="mentions"><summary>Mentions légales</summary>
-<h4>Éditeur du site</h4><p>Fredner Desjardins, entrepreneur individuel (EI), exerçant sous le nom commercial Servalya. SIREN : 847 743 101 · TVA intracommunautaire : FR89847743101. Adresse : 6 allée du Lacanau, 33380 Mios, France. E-mail : contact@servalya.fr.</p>
-<h4>Directeur de la publication</h4><p>Fredner Desjardins.</p>
-<h4>Hébergement</h4><p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-<h4>Paiements</h4><p>Les paiements sont traités par Stripe. Servalya n'a jamais accès aux numéros de carte.</p>
-<h4>Propriété intellectuelle</h4><p>Les textes, visuels et modèles de réponses présentés sur ce site appartiennent à Servalya. Toute reproduction sans accord écrit est interdite.</p>
-</details>
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>Mes clients savent-ils que c'est un assistant ?</summary><p>Oui. Il se présente comme l'assistant virtuel de votre entreprise : c'est obligatoire, et c'est plus honnête.</p></details>
+      <details><summary>Je garde mon numéro ?</summary><p>Oui. Seuls les appels que vous ne prenez pas sont renvoyés vers l'assistant.</p></details>
+      <details><summary>Et les urgences gaz ?</summary><p>L'assistant donne tout de suite les consignes de sécurité et le numéro d'urgence gaz, puis vous prévient par SMS.</p></details>
+      <details><summary>Mes clients veulent parler à un humain.</summary><p>C'est pour ça que tout vous arrive par SMS : vous rappelez vite, avec toutes les infos. Aujourd'hui, ils tombent sur un répondeur.</p></details>
+      <details><summary>J'ai déjà un secrétariat.</summary><p>L'assistant peut prendre le relais seulement en dehors de ses horaires : le soir, le week-end et pendant les pauses.</p></details>
+      <details><summary>Y a-t-il un engagement ?</summary><p>Non. Les abonnements sont résiliables chaque mois, et le pilote réseau est sans engagement.</p></details>
+    </div>
+  </div>
+</section>
 
-<details id="cgv"><summary>Conditions générales de vente</summary>
-<h4>1. Qui vend, à qui</h4><p>Les offres de ce site sont vendues par Fredner Desjardins EI, nom commercial Servalya (SIREN 847 743 101). Elles sont réservées aux professionnels. En commandant, vous déclarez agir pour les besoins de votre activité professionnelle.</p>
-<h4>2. Les offres</h4><p>Kit SAV de janvier : 20 réponses SAV rédigées pour votre boutique à partir de vos réponses au questionnaire, livrées par e-mail sous 48 h ouvrées après réception du questionnaire complet, avec 14 jours d'essai de l'assistant, qui s'arrête seul, sans engagement.</p>
-<h4>3. Prix et paiement</h4><p>Les prix sont indiqués en euros hors taxes, TVA à 20 % en plus. Le paiement se fait en ligne, par carte, au moment de la commande. Une facture est envoyée par e-mail.</p>
-<h4>4. Livraison et utilisation du kit</h4><p>Le kit est un contenu numérique personnalisé pour votre boutique. Vous pouvez l'utiliser librement pour votre propre service client, mais pas le revendre ni le diffuser à d'autres entreprises.</p>
-<h4>5. Satisfait ou remboursé</h4><p>Si le kit ne vous fait pas gagner de temps dès la première semaine, écrivez à contact@servalya.fr dans les 15 jours suivant la livraison : vous êtes remboursé intégralement.</p>
-<h4>6. Assistant IA</h4><p>Les brouillons sont préparés par un assistant d'intelligence artificielle à partir de vos règles. Vous restez libre de les relire, de les modifier ou de ne pas les envoyer, et responsable des réponses que vous envoyez à vos clients.</p>
-<h4>7. Responsabilité</h4><p>Servalya s'engage à fournir un travail soigné et conforme au droit de la consommation en vigueur à la date de rédaction. Le kit et les réponses fournies ne constituent pas un conseil juridique. Sa responsabilité est limitée au montant payé pour la commande concernée.</p>
-<h4>8. Retard de paiement</h4><p>Pour les factures payables hors paiement en ligne : pénalités au taux de la BCE majoré de 10 points et indemnité forfaitaire de 40 € pour frais de recouvrement.</p>
-<h4>9. Droit applicable</h4><p>Droit français. En cas de désaccord, nous cherchons d'abord une solution amiable ; à défaut, le litige est porté devant le tribunal compétent du ressort du siège de Servalya.</p>
-</details>
+<section class="band final">
+  <div class="wrap">
+    <h2>Entendez ce que vos clients entendraient</h2>
+    <p>Une démo de 15 minutes, avec un appel en direct à l'assistant. Vous repartez avec une idée claire de ce qu'il récupérerait chez vous.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:contact@servalya.fr?subject=Demande%20de%20d%C3%A9mo%20Servalya">Réserver une démo</a>
+      <a class="btn ghost" href="mailto:contact@servalya.fr?subject=Devenir%20pilote">Devenir pilote</a>
+    </div>
+  </div>
+</section>
 
-<details id="confidentialite"><summary>Politique de confidentialité</summary>
-<p>Responsable du traitement : Fredner Desjardins EI (Servalya), contact@servalya.fr.</p>
-<div class="scroll"><table><thead><tr><th>Données</th><th>Pourquoi</th><th>Base légale</th><th>Conservation</th></tr></thead><tbody>
-<tr><td>Nom, entreprise, e-mail, paiement</td><td>Commande et facture</td><td>Contrat, obligation comptable</td><td>10 ans (factures)</td></tr>
-<tr><td>Réponses au questionnaire</td><td>Rédiger votre kit</td><td>Contrat</td><td>3 ans après la dernière commande</td></tr>
-<tr><td>Messages SAV pendant l'essai</td><td>Préparer les brouillons</td><td>Contrat</td><td>Supprimés 30 jours après l'essai</td></tr>
-<tr><td>E-mails échangés</td><td>Répondre à vos questions</td><td>Intérêt légitime</td><td>3 ans après le dernier échange</td></tr>
-</tbody></table></div>
-<p>Prestataires : Stripe (paiement), Tally (questionnaire), Google Workspace (messagerie), Supabase (base de données hébergée à Paris), Mistral AI (assistant IA ; les échanges sont conservés au plus 30 jours par Mistral pour la surveillance des abus, puis supprimés), GitHub Pages (hébergement du site). Certains de ces prestataires sont des sociétés américaines (Stripe, Google, GitHub, Supabase) : les transferts éventuels hors de l'Union européenne sont encadrés par les garanties prévues par le RGPD, comme les clauses contractuelles types. Vos données ne sont ni vendues, ni utilisées pour entraîner des modèles d'IA.</p>
-<p>Vos droits : accès, rectification, effacement, opposition, limitation, portabilité, par e-mail à contact@servalya.fr. Vous pouvez aussi saisir la CNIL (cnil.fr). Ce site n'utilise pas de cookies publicitaires.</p>
-</details>
+<footer class="band">
+  <div class="wrap grid">
+    <div>
+      <img src="logo-inverse.png" alt="Servalya" width="148" height="44">
+      <p style="margin-top:16px">Mios, Gironde<br><a href="mailto:contact@servalya.fr">contact@servalya.fr</a></p>
+    </div>
+    <div>
+      <h4>Mentions légales</h4>
+      <p>Éditeur : Fredner Desjardins, entrepreneur individuel (EI), nom commercial Servalya. SIREN 847 743 101 · TVA FR89847743101. 6 allée du Lacanau, 33380 Mios, France. Directeur de la publication : Fredner Desjardins.</p>
+      <p>Hébergement : GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>© 2026 Servalya. Textes et visuels protégés.</p>
+    </div>
+  </div>
+</footer>
 
-<p>© Servalya · Fredner Desjardins EI · SIREN 847 743 101</p>
-</div></footer>
-
-<script>
-{
-  const h = document.getElementById('countdown');
-  const now = new Date();
-  const jan = new Date(now.getFullYear() + (now.getMonth() === 0 ? 0 : 1), 0, 1);
-  const d = Math.ceil((jan - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
-  if (now.getMonth() === 11 && d > 0) h.textContent = 'Janvier arrive dans ' + d + ' jour' + (d > 1 ? 's' : '') + '. Votre SAV est prêt ?';
-}
-</script>
 </body>
 </html>
