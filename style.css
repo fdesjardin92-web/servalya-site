@@ -153,3 +153,33 @@ footer a{color:var(--cream)}
 .plans.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}
 .crumb{color:var(--teal2);font-weight:600;font-size:15px;margin-bottom:14px;display:block;text-decoration:none}
 @media(max-width:760px){.cards4,.plans.two{grid-template-columns:minmax(0,1fr)}}
+
+/* ticker */
+.ticker{background:var(--cream);padding:18px 0;overflow:hidden;border-bottom:1px solid var(--line)}
+.track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.track .dup{display:flex}
+.ticker:hover .track{animation-play-state:paused}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#E3F2F1;color:var(--navy);border:1px solid #C9E5E2;border-radius:999px;padding:9px 20px 9px 9px;margin-right:14px;font-weight:600;font-size:15px;white-space:nowrap}
+.pill i{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding-inline:16px}.track .dup{display:none}}
+
+.stats{padding-inline:max(5vw,16px)}
+.stats .src{max-width:1200px;margin:22px auto 0}
+
+/* offer bar + slim footer + quote + legal */
+.offerbar{background:var(--teal);text-align:center;padding:9px 16px;font-size:14px;font-weight:600}
+.offerbar a{color:#fff;text-decoration:none}
+.offerbar a:hover{text-decoration:underline}
+.perday{font-size:14px;opacity:.8;margin-top:6px}
+.foot{background:var(--navy2);color:var(--onnavy);font-size:14px;padding:28px max(5vw,16px)}
+.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot img{height:38px;width:auto}
+.foot a{color:var(--cream)}
+blockquote.quote{margin:28px auto 0;max-width:720px;font-family:Manrope,sans-serif;font-size:clamp(20px,2.4vw,26px);font-weight:700;line-height:1.35;color:var(--navy)}
+blockquote.quote footer{all:unset;display:block;margin-top:14px;font:500 15px Inter,sans-serif;color:var(--muted)}
+.legal{max-width:780px}
+.legal h1{font-size:clamp(32px,4vw,44px);font-weight:800;margin-bottom:24px}
+.legal h2{font-size:22px;margin:32px 0 10px}
+.legal p,.legal li{color:#2A4357}
+.legal a{color:var(--teal)}
