@@ -52,7 +52,7 @@
         } else { throw new Error(j.message || 'refus'); }
       })
       .catch(function () {
-        say("L'envoi n'a pas abouti. Appelez le 06 95 07 52 95 ou écrivez à contact@servalya.fr.", false);
+        say("L'envoi n'a pas abouti. Appelez le 01 59 13 05 09 ou écrivez à contact@servalya.fr.", false);
       })
       .finally(function () { btn.disabled = false; });
   });
