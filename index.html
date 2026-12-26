@@ -3,9 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Servalya réceptionniste IA</title>
+<title>Réceptionniste IA pour artisans et agences | Servalya</title>
 <meta name="claude:search" content="Site vitrine de Servalya : un assistant téléphonique qui décroche quand l'entreprise ne peut pas, repère les urgences et envoie un résumé par SMS. Le visiteur découvre le fonctionnement, les offres pour artisans et pour réseaux d'agences, puis réserve une démo. Style premium bleu nuit, vert sarcelle et crème, avec une maquette de téléphone. Page d'accueil, landing page, site d'entreprise.">
-<meta name="description" content="Servalya : votre assistant téléphonique répond 24 h sur 24, repère les urgences et vous envoie chaque demande par SMS. Pour les artisans et les réseaux d'agences.">
+<meta name="description" content="Servalya, réceptionniste IA en service géré : votre assistant téléphonique décroche 24 h sur 24, repère les urgences et vous envoie chaque demande par SMS. Dès 99 € HT/mois.">
+<link rel="canonical" href="https://servalya.fr/">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Servalya">
+<meta property="og:title" content="Réceptionniste IA pour artisans et agences | Servalya"><meta property="og:description" content="Servalya, réceptionniste IA en service géré : votre assistant téléphonique décroche 24 h sur 24, repère les urgences et vous envoie chaque demande par SMS. Dès 99 € HT/mois.">
+<meta property="og:url" content="https://servalya.fr/"><meta property="og:image" content="https://servalya.fr/logo-inverse.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Servalya", "url": "https://servalya.fr/", "logo": "https://servalya.fr/logo-nav.png", "telephone": "+33 6 95 07 52 95", "email": "contact@servalya.fr", "areaServed": "FR", "address": {"@type": "PostalAddress", "addressLocality": "Mios", "postalCode": "33380", "addressCountry": "FR"}, "description": "Servalya, réceptionniste IA en service géré : votre assistant téléphonique décroche 24 h sur 24, repère les urgences et vous envoie chaque demande par SMS. Dès 99 € HT/mois.", "founder": {"@type": "Person", "name": "Fredner Desjardins"}}</script>
 <link rel="icon" href="symbole.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,7 +30,7 @@
       <a href="#confiance">Confiance</a>
       <a href="#faq">Questions</a>
     </nav>
-    <a class="btn main" href="mailto:contact@servalya.fr?subject=Demande%20de%20d%C3%A9mo%20Servalya">Réserver une démo</a>
+    <a class="btn main" href="#demo">Réserver une démo</a>
   </div>
 </header>
 
@@ -36,9 +42,10 @@
       <h1>Plus aucun appel perdu.</h1>
       <p class="lead">Quand vous ne pouvez pas décrocher, votre assistant répond avec le nom de votre entreprise, repère les urgences et vous envoie la demande par SMS. Vous rappelez quand vous pouvez, avec toutes les infos.</p>
       <div class="cta">
-        <a class="btn main" href="mailto:contact@servalya.fr?subject=Demande%20de%20d%C3%A9mo%20Servalya">Réserver une démo</a>
+        <a class="btn main" href="#demo">Réserver une démo</a>
         <a class="btn ghost" href="#offres">Voir les offres</a>
       </div>
+      <p class="call-line">Une question ? Appelez le <a class="tel" href="tel:+33695075295">06 95 07 52 95</a></p>
     </div>
     <div>
       <div class="stage">
@@ -138,7 +145,7 @@
           <li>SMS de résumé après chaque appel</li>
           <li>Prise de rendez-vous dans votre agenda</li>
         </ul>
-        <a class="btn ghost" href="mailto:contact@servalya.fr?subject=Offre%20Essentiel">Démarrer avec Essentiel</a>
+        <a class="btn ghost" href="#demo" data-offre="Essentiel">Démarrer avec Essentiel</a>
       </div>
       <div class="plan best">
         <p class="kind">Artisans et indépendants <span class="reco">Recommandé</span></p>
@@ -152,7 +159,7 @@
           <li>Écoute des appels et amélioration du script</li>
           <li>Bilan mensuel</li>
         </ul>
-        <a class="btn main" href="mailto:contact@servalya.fr?subject=Offre%20Complet">Démarrer avec Complet</a>
+        <a class="btn main" href="#demo" data-offre="Complet">Démarrer avec Complet</a>
       </div>
       <div class="plan">
         <p class="kind">Réseaux et multi-sites</p>
@@ -165,7 +172,7 @@
           <li>Bilan à 30 jours, agence par agence</li>
           <li>Déploiement ensuite sur devis, selon vos volumes</li>
         </ul>
-        <a class="btn ghost" href="mailto:contact@servalya.fr?subject=Pilote%20r%C3%A9seau">Lancer un pilote</a>
+        <a class="btn ghost" href="#demo" data-offre="Pilote réseau">Lancer un pilote</a>
       </div>
     </div>
     <p class="note">Prix hors taxes, TVA à 20 % en plus. Mise en service artisans et indépendants : 290 € HT, offerte aux 3 premiers clients, jusqu'au 31 janvier 2027.</p>
@@ -210,21 +217,26 @@
   </div>
 </section>
 
-<section class="band final">
-  <div class="wrap">
-    <h2>Vous faites votre métier. Servalya s'occupe du téléphone.</h2>
-    <p>Aucun appel ne reste sans réponse. Réservez une démo de 15 minutes, avec un appel en direct à l'assistant.</p>
-    <div class="cta">
-      <a class="btn main" href="mailto:contact@servalya.fr?subject=Demande%20de%20d%C3%A9mo%20Servalya">Réserver une démo</a>
-      <a class="btn ghost" href="mailto:contact@servalya.fr?subject=Devenir%20pilote">Devenir pilote</a>
-    </div>
-  </div>
-</section>
+<section class="band final" id="demo"><div class="wrap">
+<h2>Réservez votre démo de 15 minutes</h2>
+<p>Laissez vos coordonnées : nous vous rappelons pour fixer un créneau, avec un appel en direct à l'assistant configuré pour votre métier. Vous pouvez aussi appeler le <a class="tel" href="tel:+33695075295">06 95 07 52 95</a>.</p>
+<form id="demande" class="lead-form" data-key="A_REMPLACER_PAR_LA_CLE_WEB3FORMS" novalidate>
+<div class="row"><label>Nom et prénom<input name="nom" autocomplete="name" required></label><label>Entreprise<input name="entreprise" autocomplete="organization" required></label></div>
+<div class="row"><label>Téléphone<input name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></label><label>E-mail<input name="email" type="email" autocomplete="email" required></label></div>
+<div class="row"><label>Métier<select name="metier"><option>Artisan</option><option>Agent immobilier</option><option>Agent d'assurance</option><option>Réseau d'agences</option><option>Autre</option></select></label><label>Offre qui vous intéresse<select name="offre"><option>Je ne sais pas encore</option><option>Essentiel</option><option>Complet</option><option>Pilote réseau</option><option>Devenir pilote</option></select></label></div>
+<label>Votre besoin (facultatif)<textarea name="message" rows="3" placeholder="Ex. : je rate des appels pendant les chantiers"></textarea></label>
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn main" type="submit">Être rappelé pour une démo</button>
+<p class="form-status" role="status" aria-live="polite"></p>
+<p class="form-legal">Vos coordonnées servent uniquement à vous recontacter. <a href="confidentialite/">Confidentialité</a></p>
+</form>
+</div></section>
 
 <footer class="foot"><div class="wrap">
 <img src="logo-nav.png" alt="Servalya" width="161" height="44">
 <p>© 2026 Servalya · <a href="mentions-legales/">Mentions légales</a> · <a href="confidentialite/">Confidentialité</a> · <a href="mailto:contact@servalya.fr">contact@servalya.fr</a></p>
 </div></footer>
 
+<script src="form.js" defer></script>
 </body>
 </html>

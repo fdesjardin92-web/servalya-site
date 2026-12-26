@@ -259,3 +259,20 @@ header.top .btn.main,.hero .btn.main,.final .btn.main{color:var(--navy)}
 .offerbar a::before{content:"Offre pilote";display:inline-block;margin-right:10px;padding:2px 10px;border-radius:999px;background:rgba(95,196,191,.14);color:#5FC4BF;font-weight:700;font-size:12px}
 header.top{background:#0B1D2B;border-bottom:1px solid rgba(248,245,239,.08)}
 header.top .wrap{padding-top:14px;padding-bottom:14px}
+/* formulaire de demande de démo */
+.call-line{margin-top:16px;font-size:15px;color:var(--onnavy)}
+.call-line .tel,.final .tel{color:var(--cream);font-weight:600;white-space:nowrap}
+.lead-form{max-width:720px;margin:32px auto 0;text-align:left;display:grid;gap:14px}
+.lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--cream)}
+.lead-form input,.lead-form select,.lead-form textarea{font:inherit;font-weight:400;color:var(--ink);background:#fff;border:1.5px solid transparent;border-radius:10px;padding:12px 14px;min-height:48px;width:100%;box-sizing:border-box}
+.lead-form input:focus-visible,.lead-form select:focus-visible,.lead-form textarea:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+.lead-form input:user-invalid{border-color:#E8836F}
+.lead-form .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:600}
+.lead-form .btn:disabled{opacity:.6;cursor:wait}
+.lead-form .hp{position:absolute;left:-9999px}
+.final .form-status{margin:0;min-height:1.4em;font-size:15px;max-width:none}
+.form-status.ok{color:var(--teal2)}.form-status.err{color:#F4A693}
+.final .form-legal{margin:0;font-size:13px;max-width:none}
+.final .form-legal a{color:var(--cream)}
+@media(max-width:640px){.lead-form .row{grid-template-columns:minmax(0,1fr)}.lead-form .btn{justify-self:stretch}}
