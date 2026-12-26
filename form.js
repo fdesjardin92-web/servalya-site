@@ -28,6 +28,7 @@
     if (data.get('botcheck')) return; // robot
 
     if (!READY) {
+      say("Votre messagerie va s'ouvrir avec votre demande. Si rien ne s'ouvre, appelez le 01 59 13 05 09 ou écrivez à contact@servalya.fr.", true);
       var body = ['Nom : ' + data.get('nom'), 'Entreprise : ' + data.get('entreprise'),
         'Métier : ' + data.get('metier'), 'Offre : ' + data.get('offre'),
         'Téléphone : ' + data.get('telephone'), 'E-mail : ' + data.get('email'),

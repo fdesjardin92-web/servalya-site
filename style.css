@@ -262,7 +262,7 @@ header.top .btn.main,.hero .btn.main,.final .btn.main{color:var(--navy)}
 /* bandeau d'offre : intégré au bleu nuit, plus discret et plus chic */
 .offerbar{background:#0B1D2B;border-bottom:1px solid rgba(248,245,239,.08);padding:8px 16px;font-size:14px;font-weight:500}
 .offerbar a{color:#C9D3DA}
-.offerbar a::before{content:"Offre pilote";display:inline-block;margin-right:10px;padding:2px 10px;border-radius:999px;background:rgba(95,196,191,.14);color:#5FC4BF;font-weight:700;font-size:12px}
+.offerbar a::before{content:"Offre de lancement";display:inline-block;margin-right:10px;padding:2px 10px;border-radius:999px;background:rgba(95,196,191,.14);color:#5FC4BF;font-weight:700;font-size:12px}
 header.top{background:#0B1D2B;border-bottom:1px solid rgba(248,245,239,.08)}
 header.top .wrap{padding-top:14px;padding-bottom:14px}
 /* formulaire de demande de démo */
@@ -285,4 +285,4 @@ header.top .wrap{padding-top:14px;padding-bottom:14px}
 
 /* barre d'action mobile */
 .mbar{display:none}
-@media(max-width:760px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy2);border-top:1px solid rgba(255,255,255,.12)}.mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--cream);color:var(--navy)}.mbar a+a{background:var(--teal);color:#fff}body{padding-bottom:72px}}
+@media(max-width:760px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy2);border-top:1px solid rgba(255,255,255,.12)}.mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--cream);color:var(--navy)}.mbar a+a{background:var(--teal);color:#fff}body{padding-bottom:72px;background:var(--navy2)}}
