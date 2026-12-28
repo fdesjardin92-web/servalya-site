@@ -49,7 +49,15 @@
       .then(function (j) {
         if (j.success) {
           form.reset();
-          say('Merci, votre demande est bien reçue. Nous vous recontactons pour fixer la démo.', true);
+          say('Merci, votre demande est bien reçue. Nous vous rappelons pour fixer la démo. Vous pouvez aussi ', true);
+          var a = document.createElement('a');
+          a.href = 'https://calendar.app.google/CxwLWUTQPHvNe3cs6';
+          a.target = '_blank'; a.rel = 'noopener';
+          a.textContent = 'choisir dès maintenant votre créneau';
+          a.setAttribute('aria-label', 'Choisir votre créneau (nouvel onglet)');
+          a.style.color = 'inherit';
+          status.appendChild(a);
+          status.appendChild(document.createTextNode('.'));
         } else { throw new Error(j.message || 'refus'); }
       })
       .catch(function () {
