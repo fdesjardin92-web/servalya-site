@@ -285,4 +285,4 @@ header.top .wrap{padding-top:14px;padding-bottom:14px}
 
 /* barre d'action mobile */
 .mbar{display:none}
-@media(max-width:760px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy2);border-top:1px solid rgba(255,255,255,.12)}.mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--cream);color:var(--navy)}.mbar a+a{background:var(--teal);color:#fff}body{padding-bottom:72px;background:var(--navy2)}}
+@media(max-width:760px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy2);border-top:1px solid rgba(255,255,255,.12)}.mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--cream);color:var(--navy)}.mbar a+a{background:var(--teal);color:#fff}body:has(.mbar) footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}
